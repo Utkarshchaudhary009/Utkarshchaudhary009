@@ -1,35 +1,30 @@
-# Hi there, I'm Utkarsh Chaudhary! 👋
+# Utkarsh Chaudhary
 
-![https://drive.google.com/file/d/1r0VnuZR7Am_J7nyd8FBvzq1Fho3W1Fvx/view](https://github.com/Utkarshchaudhary009/Utkarshchaudhary009/blob/main/UtkarshChaudhary009.png)
+I am an 18-year-old developer completing 12th grade in India. I build products that solve concrete problems, learn new technologies, and experiment with them across web, Android, CLI tooling, and AI agents.
 
-## About Me 🌟 
-I am a 11th-grade student passionate about web development and AI/ML. Skilled in HTML, CSS, JavaScript, Node.js, React, Next.js, Python, and Flask. Creator of the "Friday" voice assistant. Always eager to learn and contribute to open source
-### Web Development
-- **[Virat.Kohli](https://github.com/Utkarshchaudhary009/virat.kohli):** A dedicated fan page celebrating the life and achievements of Virat Kohli, featuring images, stats, and interactive content.
-![Bio image](https://github.com/Utkarshchaudhary009/Utkarshchaudhary009/raw/main/bio.png)
+## Featured projects
 
-![Gallery image](https://github.com/Utkarshchaudhary009/Utkarshchaudhary009/raw/main/gallery.png)
+- [yt-blood](https://github.com/Utkarshchaudhary009/yt-blood). Blood-native rewrite of `yt-dlp` and YouTube transcript tooling as a single ~2.7 MB binary for downloads, transcripts, search, playlists, and channels, with no Python or Node runtime.
+- [aftermoon](https://github.com/Utkarshchaudhary009/aftermoon). Android music player built with Kotlin, Jetpack Compose, and Media3 ExoPlayer, with cloud sync and local backups.
+- [antra-blood](https://github.com/Utkarshchaudhary009/antra-blood). Blood-native rewrite of the Antra API and its tunnel workflow, with no Python or Node runtime.
+- [my-browser](https://github.com/Utkarshchaudhary009/my-browser). Self-hosted Chrome extension to CDP WebSocket relay with zero runtime npm dependencies. It lets a remote AI agent drive a logged-in tab without cookie exports or third-party relay servers.
 
-![Home image](https://github.com/Utkarshchaudhary009/Utkarshchaudhary009/raw/main/home.png)
+## More work
 
-### Robotics
-- **[Smart Home](https://github.com/Utkarshchaudhary009/SmartHome):** Arduino-based smart home system that automates light control based on ambient light levels and door control using an ultrasonic sensor.
+- [tubelens](https://github.com/Utkarshchaudhary009/tubelens). API-first YouTube data API built on Next.js Route Handlers, Drizzle ORM, Neon Postgres, Upstash Redis, and `youtubei.js`.
+- [opencode-antigravity-auth](https://github.com/Utkarshchaudhary009/opencode-antigravity-auth). OpenCode custom-provider plugin for Google OAuth, multi-account rotation, quota inspection, and language-server bridge support.
+- [ui-lab](https://github.com/Utkarshchaudhary009/ui-lab). Local and hosted workbench where AI agents and humans publish React components and inspect them at mobile, tablet, and desktop widths.
+- [cadence](https://github.com/Utkarshchaudhary009/cadence). Android book reader and audio playback app built with Kotlin, Jetpack Compose, offline storage, and Gemini.
+- [Entities](https://github.com/Utkarshchaudhary009/Entities). Full-stack commerce and brand management app built with Next.js, Prisma, Clerk, Inngest, and Bun.
+- [dotfiles](https://github.com/Utkarshchaudhary009/dotfiles). `agenv`, a portable encrypted AI developer environment manager for Windows, Linux, and macOS.
 
-### AI/ML
-- **[Friday - Voice Assistant](https://github.com/Utkarshchaudhary009/friday):** Python-based voice assistant inspired by Iron Man's AI J.A.R.V.S, capable of performing various tasks and responding to voice commands.
+## Stack
 
-## Skills
-- **Web Development:** ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white)
-- **AI/ML:** ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat&logo=flask&logoColor=white)
+- Languages include TypeScript, Kotlin, Blood, Python, JavaScript, and Shell.
+- Frameworks and tools include Next.js, React, Jetpack Compose, Media3, Bun, Drizzle ORM, Prisma, Neon Postgres, Upstash Redis, and MCP.
 
-## Contact 📧
-🔗 **Email:** [utkarshchaudhary426@gmail.com](mailto:utkarshchaudhary426@gmail.com) <br>
-🔗 **Instagram:** [utkarsh_chaudhary_009](https://www.instagram.com/utkarsh_chaudhary_009/)<br>
-🔗 **GitHub:** [Utkarshchaudhary009](https://github.com/Utkarshchaudhary009)
+## Contact
 
-## GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Utkarshchaudhary009&show_icons=true&theme=radical)
-
----
-
-*Let's connect and create something amazing together!*
+- Email at [utkarshchaudhary426@gmail.com](mailto:utkarshchaudhary426@gmail.com)
+- Website at [utkarshchaudhary.space](https://www.utkarshchaudhary.space/home)
+- GitHub at [Utkarshchaudhary009](https://github.com/Utkarshchaudhary009)
